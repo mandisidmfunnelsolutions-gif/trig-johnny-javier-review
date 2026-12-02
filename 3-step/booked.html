@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>You're Booked With Johnny &amp; Javier | Watch This Before Your Call</title>
+  <meta name="description" content="Your strategy session with Johnny Brock and Javier Martinez at The Real Insurance Group is confirmed. Watch the 7-minute pre-call briefing before we meet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800;1,62..125,400..800&family=Playfair+Display:ital,wght@0,400..600;1,400&display=swap" rel="stylesheet" />
+  <style>
+
+    /* ==========================================================================
+       1. GHL FULL-BLEED VIEWPORT ESCAPE & RESET
+       ========================================================================== */
+    #__nuxt,
+    #preview-container,
+    .preview-container,
+    .hl_page-preview--content,
+    .hl_wrapper,
+    .hl_wrapper--inner,
+    .c-wrapper,
+    .c-section,
+    .c-row,
+    .c-column,
+    .c-custom-code,
+    .custom-code-container,
+    .inner-page-content,
+    .c-section > .inner,
+    .c-row > .inner,
+    .c-column > .inner,
+    div[data-page-element="Section"],
+    div[data-page-element="Row"],
+    div[data-page-element="Column"],
+    div[data-page-element="CustomJS/HTML"],
+    div[id^="section-"],
+    div[id^="row-"],
+    div[id^="col-"],
+    div[id^="custom-code-"],
+    div[id^="section-"] > .inner,
+    div[id^="row-"] > .inner,
+    div[id^="col-"] > .inner,
+    .container-fluid,
+    .row,
+    .col,
+    .col-md-12 {
+      max-width: 100% !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: visible !important;
+      height: auto !important;
+    }
+
+
+    /* ==========================================================================
+       2. TRIG 3-STEP SPLIT-TEST DESIGN SYSTEM (TACTILE MOTION, ZERO AI SLOP)
+       ========================================================================== */
+    :root {
+      --black: #000000;
+      --soft: #0b0b0b;
+      --paper: #f5f5f3;
+      --white: #ffffff;
+      --ink: #0a0a0a;
+      --body: #333333;
+      --muted: #545454;
+      --on-d: #e6e4de;
+      --on-d-m: #b5b2aa;
+      --gold: #c9a86a;
+      --gold-ink: #705422;
+      --line: rgba(10, 10, 10, 0.14);
+      --line-d: rgba(255, 255, 255, 0.15);
+      --r: 2px;
+      --font-sans: 'Archivo', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.62;
+      color: var(--body);
+      background: var(--black);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .rig-grain {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/%3E%3C/svg%3E");
+      opacity: 0.028;
+    }
+
+    .rig-scroll-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--gold);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 9999;
+      pointer-events: none;
+    }
+
+    .rig-wrap {
+      width: min(1240px, 100% - clamp(32px, 7vw, 128px));
+      margin: 0 auto;
+    }
+
+    .rig-h {
+      font-family: var(--font-sans);
+      font-weight: 800;
+      font-variation-settings: "wdth" 96;
+      letter-spacing: -0.028em;
+      line-height: 1.04;
+      margin: 0;
+    }
+
+    .rig-e {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+    }
+
+    /* Kinetic Entrance & Architectural Draw-In */
+    @keyframes rigEnterUp {
+      from { opacity: 0; transform: translate3d(0, 16px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    @keyframes rigRuleDraw {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    .rig-stagger-1 { animation: rigEnterUp 0.55s var(--ease) both; }
+    .rig-stagger-2 { animation: rigEnterUp 0.55s var(--ease) 0.09s both; }
+    .rig-stagger-3 { animation: rigEnterUp 0.55s var(--ease) 0.18s both; }
+    .rig-stagger-4 { animation: rigEnterUp 0.55s var(--ease) 0.26s both; }
+
+    .rig-reveal {
+      opacity: 0;
+      transform: translate3d(0, 16px, 0);
+      transition: opacity 0.45s var(--ease), transform 0.45s var(--ease);
+    }
+
+    .rig-reveal.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Signature TRIG Button-in-Button CTA + Tactile Sheen */
+    .rig-btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 58px;
+      padding: 6px 6px 6px 24px;
+      border: none;
+      border-radius: var(--r);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.18s var(--ease), background-color 0.18s var(--ease), box-shadow 0.22s var(--ease);
+    }
+
+    .rig-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.28) 50%, transparent 70%);
+      transform: translateX(-110%);
+      transition: transform 0.55s var(--ease);
+      pointer-events: none;
+    }
+
+    .rig-btn:hover::after {
+      transform: translateX(110%);
+    }
+
+    .rig-btn-gold {
+      background: var(--gold);
+      color: #111111;
+    }
+
+    .rig-btn-gold:hover {
+      background: #d5b67b;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -10px rgba(201, 168, 106, 0.35);
+    }
+
+    .rig-btn-dark {
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .rig-btn-dark:hover {
+      background: #1c1c1c;
+      transform: translateY(-2px);
+    }
+
+    .rig-btn:active {
+      transform: translateY(1px);
+    }
+
+    .rig-btn-arrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      border-radius: var(--r);
+      flex-shrink: 0;
+      transition: transform 0.18s var(--ease);
+    }
+
+    .rig-btn-gold .rig-btn-arrow {
+      background: #111111;
+      color: var(--gold);
+    }
+
+    .rig-btn-dark .rig-btn-arrow {
+      background: rgba(255, 255, 255, 0.14);
+      color: var(--white);
+    }
+
+    .rig-btn:hover .rig-btn-arrow {
+      transform: translateX(3px);
+    }
+
+    .rig-btn:focus-visible,
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    /* Footer */
+    .rig-footer {
+      background: var(--black);
+      border-top: 1px solid var(--line-d);
+      padding: 40px 0 46px;
+      text-align: center;
+      color: var(--on-d-m);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .rig-footer-logo {
+      width: 112px;
+      height: auto;
+      margin: 0 auto 14px;
+    }
+
+    .rig-footer p {
+      margin: 0 0 6px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .rig-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+
+    .tk {
+      background: var(--black);
+      color: var(--white);
+      padding: 32px 0 72px;
+      border-bottom: 1px solid var(--line-d);
+    }
+
+    .tk-head {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 36px;
+    }
+
+    .tk-logo {
+      width: 120px;
+      height: auto;
+      margin: 0 auto 20px;
+    }
+
+    .tk-head h1 {
+      font-size: clamp(2.15rem, 4.1vw, 3.45rem);
+      color: var(--white);
+      margin: 0 0 14px;
+    }
+
+    .tk-head h1 .rig-e {
+      display: block;
+      color: var(--gold);
+      margin-top: 4px;
+    }
+
+    .tk-sub {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--on-d);
+      margin: 0 auto 24px;
+      max-width: 640px;
+    }
+
+    .tk-meta-bar {
+      display: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px 24px;
+      padding: 14px 20px;
+      border-top: 1px solid var(--line-d);
+      border-bottom: 1px solid var(--line-d);
+      font-size: 15.5px;
+      color: var(--white);
+      margin: 0 auto 18px;
+    }
+
+    .tk-cal-links {
+      display: none;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .tk-cal-btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 10px 18px;
+      border: 1px solid var(--line-d);
+      border-radius: var(--r);
+      background: var(--soft);
+      color: var(--white);
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: border-color 0.18s var(--ease), background-color 0.18s var(--ease);
+    }
+
+    .tk-cal-btn:hover {
+      border-color: var(--gold);
+      background: #161616;
+    }
+
+    .tk-g {
+      display: grid;
+      grid-template-columns: 1.38fr 0.62fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .tk-vsl-box {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: var(--soft);
+      border: 1px solid var(--line-d);
+      border-radius: var(--r);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .tk-vsl-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .tk-vsl-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.34);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      transition: opacity 0.2s var(--ease);
+    }
+
+    .tk-vsl-overlay.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .tk-play-gold {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #111111;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+      transition: transform 0.18s var(--ease);
+    }
+
+    .tk-vsl-box:hover .tk-play-gold {
+      transform: scale(1.04);
+    }
+
+    .tk-vsl-pill {
+      padding: 6px 14px;
+      background: rgba(0, 0, 0, 0.84);
+      border: 1px solid var(--line-d);
+      border-radius: var(--r);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .tk-chapters {
+      background: var(--soft);
+      border: 1px solid var(--line-d);
+      border-radius: var(--r);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .tk-chapters-title {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--on-d-m);
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line-d);
+      margin: 0 0 6px;
+    }
+
+    .tk-chapter-btn {
+      width: 100%;
+      min-height: 44px;
+      background: none;
+      border: none;
+      border-bottom: 1px solid var(--line-d);
+      padding: 9px 4px;
+      display: grid;
+      grid-template-columns: 28px 1fr auto;
+      gap: 10px;
+      align-items: center;
+      text-align: left;
+      color: var(--on-d);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.16s var(--ease);
+    }
+
+    .tk-chapter-btn:last-child {
+      border-bottom: none;
+    }
+
+    .tk-chapter-btn:hover,
+    .tk-chapter-btn.is-active {
+      color: var(--gold);
+    }
+
+    .tk-ch-num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      color: var(--gold);
+      font-size: 14.5px;
+    }
+
+    .tk-ch-time {
+      font-size: 12.5px;
+      color: var(--on-d-m);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tk-b {
+      background: var(--paper);
+      color: var(--ink);
+      padding: clamp(64px, 7vw, 96px) 0;
+    }
+
+    .tk-b-grid {
+      display: grid;
+      grid-template-columns: 0.42fr 0.58fr;
+      gap: clamp(32px, 5vw, 68px);
+      align-items: start;
+    }
+
+    .tk-b-left h2 {
+      font-size: clamp(1.9rem, 3vw, 2.6rem);
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .tk-b-left h2 .rig-e {
+      color: var(--gold-ink);
+    }
+
+    .tk-b-left p {
+      font-size: 17px;
+      color: var(--body);
+      margin: 0 0 22px;
+    }
+
+    .tk-reschedule-note {
+      padding: 18px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+
+    .tk-reschedule-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      margin-top: 6px;
+      color: var(--gold-ink);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .tk-prep-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .tk-prep-row {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tk-prep-row h3 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 0 0 4px;
+    }
+
+    .tk-prep-row p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--body);
+    }
+
+    @media (max-width: 960px) {
+      .tk-g,
+      .tk-b-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="rig-grain" aria-hidden="true"></div>
+  <div class="rig-scroll-bar" id="rigScrollBar" aria-hidden="true"></div>
+
+  <section class="tk">
+    <div class="rig-wrap">
+      <header class="tk-head">
+        <img src="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/rig-logo-nav.webp" width="120" height="42" alt="The Real Insurance Group" class="tk-logo" />
+        <h1 class="rig-h rig-stagger-1">
+          You're On Johnny &amp; Javier's Calendar.
+          <span class="rig-e">Watch This Before Your Call.</span>
+        </h1>
+        <p class="tk-sub rig-stagger-2">
+          Your session is confirmed. This 7-minute briefing answers what most agents and agency owners ask before we meet, so we can jump straight into your numbers.
+        </p>
+
+        <div class="tk-meta-bar" id="bookedMetaBar">
+          <span><strong>Hosts:</strong> Johnny Brock &amp; Javier Martinez</span>
+          <span id="metaTime"><strong>Time:</strong> Confirmed via SMS &amp; Email</span>
+        </div>
+
+        <div class="tk-cal-links" id="verifiedCalLinks">
+          <a id="googleCalLink" class="tk-cal-btn" href="#google" target="_blank" rel="noopener noreferrer">+ Google Calendar</a>
+          <a id="appleCalLink" class="tk-cal-btn" href="#apple" download="trig-strategy-call.ics">+ Apple / iCal (.ics)</a>
+          <a id="outlookCalLink" class="tk-cal-btn" href="#outlook" target="_blank" rel="noopener noreferrer">+ Outlook Calendar</a>
+        </div>
+      </header>
+
+      <div class="tk-g rig-stagger-3">
+        <div class="tk-vsl-box" id="bookedVslBox">
+          <video id="bookedVslVideo" playsinline preload="metadata" poster="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/booked-poster.webp" src="https://therealinsurancegroup.com/assets/video/booked-vsl.mp4"></video>
+          <div class="tk-vsl-overlay" id="bookedVslOverlay">
+            <button type="button" class="tk-play-gold" id="bookedPlayBtn" aria-label="Play pre-call briefing video">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20" /></svg>
+            </button>
+            <span class="tk-vsl-pill">Watch Before Your Call &middot; 7 Min</span>
+          </div>
+        </div>
+
+        <aside class="tk-chapters" aria-label="Jump to a question">
+          <h2 class="tk-chapters-title">Jump To A Question</h2>
+          <button type="button" class="tk-chapter-btn" data-seek="38"><span class="tk-ch-num">01</span><span>What We'll Look At On The Call</span><span class="tk-ch-time">0:38</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="80"><span class="tk-ch-num">02</span><span>How Would You Train My Agents?</span><span class="tk-ch-time">1:20</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="147"><span class="tk-ch-num">03</span><span>How Does The Contract Move Work?</span><span class="tk-ch-time">2:27</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="190"><span class="tk-ch-num">04</span><span>What About My Comp And My Book?</span><span class="tk-ch-time">3:10</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="252"><span class="tk-ch-num">05</span><span>Who Pays For The Ads?</span><span class="tk-ch-time">4:12</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="282"><span class="tk-ch-num">06</span><span>What If It Doesn't Work?</span><span class="tk-ch-time">4:42</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="309"><span class="tk-ch-num">07</span><span>What If My Agency Wants To Leave Later?</span><span class="tk-ch-time">5:09</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="353"><span class="tk-ch-num">08</span><span>Is The Marketing Compliant?</span><span class="tk-ch-time">5:53</span></button>
+          <button type="button" class="tk-chapter-btn" data-seek="369"><span class="tk-ch-num">09</span><span>What To Bring</span><span class="tk-ch-time">6:09</span></button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="tk-b">
+    <div class="rig-wrap tk-b-grid">
+      <div class="tk-b-left rig-reveal">
+        <h2 class="rig-h">
+          What To Have Ready
+          <span class="rig-e">For The Call.</span>
+        </h2>
+        <p>You do not need a slide deck or financial statements. Just have rough numbers in mind so Johnny and Javier can give you real math instead of generic advice.</p>
+        <div class="tk-reschedule-note">
+          Need to move your slot? Use the link in your confirmation text or reschedule directly:<br />
+          <a id="rescheduleLink" href="book.html" class="tk-reschedule-link">Pick a different time on the calendar &rarr;</a>
+        </div>
+      </div>
+
+      <div class="tk-prep-list rig-reveal">
+        <div class="tk-prep-row">
+          <h3>Your Current Monthly Policy Volume</h3>
+          <p>Roughly how many Medicare Advantage, Supplement, or ancillary applications you or your team wrote over the last 90 days.</p>
+        </div>
+        <div class="tk-prep-row">
+          <h3>Your Primary Target Territory &amp; States</h3>
+          <p>Which counties or states you are licensed in and want to target first with paid campaigns.</p>
+        </div>
+        <div class="tk-prep-row">
+          <h3>Your Current Lead Source &amp; Monthly Ad Budget</h3>
+          <p>What you are spending today on lead vendors, mailers, or Meta ads, and what your cost per application looks like.</p>
+        </div>
+        <div class="tk-prep-row">
+          <h3>Your CRM &amp; Follow-Up Setup</h3>
+          <p>Whether you already run GoHighLevel or are still tracking leads manually across spreadsheets and text threads.</p>
+        </div>
+        <div class="tk-prep-row">
+          <h3>Team &amp; Downline Headcount</h3>
+          <p>Whether you are a solo producer or managing writing agents who need consistent inbound or booked appointments.</p>
+        </div>
+        <div class="tk-prep-row">
+          <h3>12-Month Production Goal</h3>
+          <p>The annual revenue or policy target you want to hit over the next four quarters so we size the engine accordingly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rig-footer">
+    <div class="rig-wrap">
+      <img src="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/rig-logo-nav.webp" width="112" height="40" alt="The Real Insurance Group" class="rig-footer-logo" />
+      <p>For licensed insurance professionals only. Not connected with or endorsed by the U.S. government or the federal Medicare program.</p>
+      <p style="margin-bottom:0;">&copy; 2026 The Real Insurance Group. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      
+      var CONFIG = {
+        LOCATION_ID: '6R8qbbSpBWNiFPaF6WsI',
+        WEBHOOK_URL: '__INBOUND_WEBHOOK_URL__',
+        OPTIN_PATH: '/opt-in',
+        BOOK_PATH: '/book-a-call',
+        BOOKED_PATH: '/call-booked-page',
+        PREVIEW_BOOK_ID: '__PREVIEW_BOOK_ID__',
+        PREVIEW_BOOKED_ID: '__PREVIEW_BOOKED_ID__'
+      };
+
+      var TRIGRouteResolver = {
+        extractFromNuxtData: function () {
+          var result = { nextPageId: '', nextStepSlug: '' };
+          try {
+            var el = document.getElementById('__NUXT_DATA__');
+            if (!el || !el.textContent) return result;
+            var raw = el.textContent;
+            var pageMatch = raw.match(/"funnelNextPageId"\s*:\s*"([^"]+)"/) || raw.match(/"nextPageId"\s*:\s*"([^"]+)"/);
+            var stepMatch = raw.match(/"funnelNextStep"\s*:\s*"([^"]+)"/) || raw.match(/"nextStepUrl"\s*:\s*"([^"]+)"/);
+            if (pageMatch && pageMatch[1]) result.nextPageId = pageMatch[1];
+            if (stepMatch && stepMatch[1]) result.nextStepSlug = stepMatch[1];
+          } catch (err) {}
+          return result;
+        },
+
+        resolveGhlNextStepUrl: function (localFile, defaultLivePath, fallbackPreviewId) {
+          var host = window.location.hostname || '';
+          var pathName = window.location.pathname || '';
+          var proto = window.location.protocol || '';
+          if (proto === 'file:' || host === 'localhost' || host === '127.0.0.1' || host.indexOf('github.io') !== -1) {
+            return localFile;
+          }
+          var nuxt = this.extractFromNuxtData();
+          var isPreview = pathName.indexOf('/v2/preview/') !== -1 ||
+                          pathName.indexOf('/preview/') !== -1 ||
+                          host.indexOf('gohighlevel.com') !== -1 ||
+                          host.indexOf('leadconnectorhq.com') !== -1 ||
+                          host.indexOf('msgsndr.com') !== -1;
+
+          if (isPreview) {
+            var targetId = nuxt.nextPageId || (fallbackPreviewId && fallbackPreviewId.indexOf('__') === -1 ? fallbackPreviewId : '');
+            if (targetId) {
+              var prefix = pathName.indexOf('/v2/preview/') !== -1 ? '/v2/preview/' : '/preview/';
+              return prefix + targetId;
+            }
+          }
+          if (nuxt.nextStepSlug) {
+            return '/' + nuxt.nextStepSlug.replace(/^\/+/, '');
+          }
+          return defaultLivePath;
+        },
+
+        preserveQueryParams: function (targetUrl, extraParams) {
+          try {
+            var currentParams = new URLSearchParams(window.location.search || '');
+            if (extraParams && typeof extraParams === 'object') {
+              Object.keys(extraParams).forEach(function (k) {
+                if (extraParams[k] !== undefined && extraParams[k] !== null && extraParams[k] !== '') {
+                  currentParams.set(k, String(extraParams[k]));
+                }
+              });
+            }
+            var qs = currentParams.toString();
+            if (!qs) return targetUrl;
+            var sep = targetUrl.indexOf('?') !== -1 ? '&' : '?';
+            return targetUrl + sep + qs;
+          } catch (e) {
+            return targetUrl;
+          }
+        },
+
+        navigateWithFailsafe: function (targetUrl, timeoutMs) {
+          var navigated = false;
+          var go = function () {
+            if (navigated) return;
+            navigated = true;
+            window.location.href = targetUrl;
+          };
+          setTimeout(go, timeoutMs || 800);
+          return go;
+        }
+      };
+
+      (function initMotion() {
+        var bar = document.getElementById('rigScrollBar');
+        var parallaxNodes = document.querySelectorAll('[data-parallax]');
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var ticking = false;
+
+        function updateScroll() {
+          var doc = document.documentElement;
+          var top = window.pageYOffset || doc.scrollTop || 0;
+          var max = Math.max(1, (doc.scrollHeight || 1) - window.innerHeight);
+          if (bar) {
+            bar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, top / max)).toFixed(4) + ')';
+          }
+          if (!reduceMotion && parallaxNodes.length) {
+            var vh = window.innerHeight || 800;
+            for (var i = 0; i < parallaxNodes.length; i++) {
+              var node = parallaxNodes[i];
+              var rect = (node.parentElement || node).getBoundingClientRect();
+              if (rect.bottom >= -150 && rect.top <= vh + 150) {
+                var speed = parseFloat(node.getAttribute('data-parallax') || '0.08');
+                var offset = ((rect.top + rect.height * 0.5) - (vh * 0.5)) * speed;
+                var clamped = Math.max(-24, Math.min(24, -offset));
+                node.style.transform = 'translate3d(0, ' + clamped.toFixed(1) + 'px, 0)';
+              }
+            }
+          }
+          ticking = false;
+        }
+
+        window.addEventListener('scroll', function () {
+          if (!ticking) {
+            window.requestAnimationFrame(updateScroll);
+            ticking = true;
+          }
+        }, { passive: true });
+        window.addEventListener('resize', updateScroll, { passive: true });
+        updateScroll();
+
+        var reveals = document.querySelectorAll('.rig-reveal');
+        if (!reveals.length) return;
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+          reveals.forEach(function (el) { io.observe(el); });
+        } else {
+          reveals.forEach(function (el) { el.classList.add('is-visible'); });
+        }
+      })();
+  
+
+      var box = document.getElementById('bookedVslBox');
+      var video = document.getElementById('bookedVslVideo');
+      var overlay = document.getElementById('bookedVslOverlay');
+      var chapters = document.querySelectorAll('.tk-chapter-btn');
+
+      function startAt(sec, activeBtn) {
+        if (!video) return;
+        video.controls = true;
+        if (overlay) overlay.classList.add('is-hidden');
+        chapters.forEach(function (b) { b.classList.toggle('is-active', b === activeBtn); });
+        try { video.currentTime = Number(sec || 0); } catch (err) {}
+        video.play().catch(function () {});
+      }
+
+      if (box && video) {
+        box.addEventListener('click', function () {
+          if (video.paused) startAt(video.currentTime || 0, null);
+        });
+      }
+
+      chapters.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          startAt(btn.getAttribute('data-seek'), btn);
+        });
+      });
+
+      var qp = new URLSearchParams(window.location.search || '');
+      var bookBase = TRIGRouteResolver.resolveGhlNextStepUrl('book.html', CONFIG.BOOK_PATH, CONFIG.PREVIEW_BOOK_ID);
+      var resEl = document.getElementById('rescheduleLink');
+      if (resEl) resEl.href = TRIGRouteResolver.preserveQueryParams(bookBase);
+
+      var apptRaw = qp.get('appt_start') || qp.get('appointment_start_time') || qp.get('startTime') || qp.get('start_time') || '';
+      var tz = qp.get('tz') || qp.get('timezone') || 'America/Chicago';
+
+      function parseAppt(raw) {
+        if (!raw || raw.indexOf('{{') !== -1) return null;
+        var s = String(raw).trim();
+        if (/^\d{10,13}$/.test(s)) {
+          var ms = s.length === 10 ? parseInt(s, 10) * 1000 : parseInt(s, 10);
+          var d = new Date(ms);
+          return isNaN(d.getTime()) ? null : d;
+        }
+        var d2 = new Date(s);
+        return isNaN(d2.getTime()) ? null : d2;
+      }
+
+      var parsed = parseAppt(apptRaw);
+      if (parsed) {
+        var end = new Date(parsed.getTime() + 45 * 60 * 1000);
+        var metaBar = document.getElementById('bookedMetaBar');
+        var metaTime = document.getElementById('metaTime');
+        var calLinks = document.getElementById('verifiedCalLinks');
+        try {
+          var fmt = new Intl.DateTimeFormat('en-US', {
+            weekday: 'short', month: 'short', day: 'numeric', year: 'numeric',
+            hour: 'numeric', minute: '2-digit', timeZone: tz, timeZoneName: 'short'
+          }).format(parsed);
+          if (metaTime) metaTime.innerHTML = '<strong>Time:</strong> ' + fmt;
+        } catch (e) {}
+
+        function stamp(d) {
+          return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+        }
+
+        var title = 'Strategy Call with Johnny Brock & Javier Martinez (The Real Insurance Group)';
+        var details = '1-on-1 Medicare agency growth strategy session with Johnny Brock and Javier Martinez.';
+        var gUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(title) +
+          '&dates=' + stamp(parsed) + '/' + stamp(end) + '&details=' + encodeURIComponent(details) + '&ctz=' + encodeURIComponent(tz);
+        var oUrl = 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=' +
+          encodeURIComponent(title) + '&startdt=' + encodeURIComponent(parsed.toISOString()) + '&enddt=' + encodeURIComponent(end.toISOString()) +
+          '&body=' + encodeURIComponent(details);
+        var ics = [
+          'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//The Real Insurance Group//Strategy Call//EN',
+          'BEGIN:VEVENT', 'UID:' + parsed.getTime() + '@therealinsurancegroup.com',
+          'DTSTAMP:' + stamp(new Date()), 'DTSTART:' + stamp(parsed), 'DTEND:' + stamp(end),
+          'SUMMARY:' + title, 'DESCRIPTION:' + details, 'END:VEVENT', 'END:VCALENDAR'
+        ].join('\r\n');
+
+        var gEl = document.getElementById('googleCalLink');
+        var oEl = document.getElementById('outlookCalLink');
+        var aEl = document.getElementById('appleCalLink');
+        if (gEl) gEl.href = gUrl;
+        if (oEl) oEl.href = oUrl;
+        if (aEl) aEl.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+
+        if (metaBar) metaBar.style.display = 'inline-flex';
+        if (calLinks) calLinks.style.display = 'flex';
+      }
+    })();
+  </script>
+</body>
+</html>

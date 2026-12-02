@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Review Hub | Johnny Brock &amp; Javier Martinez Funnels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..800&family=Playfair+Display:ital,wght@0,400..600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root { --black:#000; --soft:#0b0b0b; --white:#fff; --gold:#c9a86a; --line:rgba(255,255,255,.15); --on-d:#e6e4de; --on-d-m:#b5b2aa; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--black); color:var(--white); font-family:'Archivo',system-ui,sans-serif; min-height:100vh; display:flex; align-items:center; padding:48px 24px; }
+    .wrap { width:min(960px,100%); margin:0 auto; }
+    .logo { width:124px; margin-bottom:28px; }
+    h1 { font-size:clamp(2rem,4vw,3.1rem); font-weight:800; font-variation-settings:"wdth" 96; letter-spacing:-0.028em; line-height:1.05; margin:0 0 12px; }
+    h1 em { font-family:'Playfair Display',Georgia,serif; font-style:italic; font-weight:400; color:var(--gold); display:block; }
+    p.sub { color:var(--on-d); font-size:17px; margin:0 0 36px; max-width:620px; line-height:1.6; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:2px; padding:28px; display:flex; flex-direction:column; justify-content:space-between; }
+    .tag { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+    .card h2 { font-size:22px; font-weight:800; margin:0 0 10px; letter-spacing:-0.02em; }
+    .card p { font-size:15.5px; color:var(--on-d-m); line-height:1.58; margin:0 0 22px; }
+    .links { display:flex; flex-direction:column; gap:10px; border-top:1px solid var(--line); padding-top:18px; }
+    a.btn { display:inline-flex; align-items:center; justify-content:space-between; padding:12px 16px; background:var(--gold); color:#111; font-weight:700; font-size:14.5px; text-decoration:none; border-radius:2px; }
+    a.btn:hover { background:#d5b67b; }
+    a.sub-link { color:var(--on-d); font-size:14px; text-decoration:underline; padding:4px 0; }
+    @media (max-width:740px) { .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <img src="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/rig-logo-nav.webp" alt="The Real Insurance Group" class="logo" />
+    <h1>Johnny Brock &amp; Javier Martinez <em>Funnel Variations For Review.</em></h1>
+    <p class="sub">Select either variation below to review the live middle-of-offer 2-step flow or the 3-step split-test variation.</p>
+    <div class="grid">
+      <section class="card">
+        <div>
+          <div class="tag">Variation A &middot; 2-Step Funnel</div>
+          <h2>Direct Split Calendar &rarr; Booked</h2>
+          <p>Built for warm middle-of-offer leads ready to pick a time immediately. Opens straight to the split-screen calendar with an interactive session focus selector and tabular TRIG ledger below.</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="./2-step/"><span>Open 2-Step Funnel (Step 1)</span><span>&rarr;</span></a>
+          <a class="sub-link" href="./2-step/booked.html">Preview Step 2: Call Booked Briefing &amp; Prep</a>
+        </div>
+      </section>
+      <section class="card">
+        <div>
+          <div class="tag">Variation B &middot; 3-Step Split Test</div>
+          <h2>Mini Opt-In &rarr; Calendar &rarr; Booked</h2>
+          <p>Short single-screen split hero with Johnny's portrait, cursor specular sheen, and CTA-triggered 4-field modal leading into the split calendar and booked briefing page.</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="./3-step/"><span>Open 3-Step Split Test (Step 1)</span><span>&rarr;</span></a>
+          <a class="sub-link" href="./3-step/book.html">Preview Step 2: Split-Screen Calendar</a>
+          <a class="sub-link" href="./3-step/booked.html">Preview Step 3: Call Booked Briefing &amp; Prep</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
