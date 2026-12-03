@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>You're Booked With Johnny &amp; Javier | Watch This Before Your Call</title>
+  <title>Confirmed: Your Session With Johnny &amp; Javier | The Real Insurance Group</title>
   <meta name="description" content="Your strategy session with Johnny Brock and Javier Martinez at The Real Insurance Group is confirmed. Watch the 7-minute pre-call briefing before we meet." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -286,128 +286,251 @@
 
 
     /* ==========================================================================
-       STEP 2: CREATIVE PRE-CALL BRIEFING + SYNCED CHAPTERS + PRE-CALL SNAPSHOT
+       STEP 2 REDESIGN: BROADSHEET CONFIRMATION + CINEMA BRIEFING + 1->2->3 TRACK
        ========================================================================== */
-    .tk {
+    .ty-topbar {
       background: var(--black);
       color: var(--white);
-      padding: 28px 0 64px;
       border-bottom: 1px solid var(--line-d);
+      padding: 16px 0;
     }
 
-    .tk-head {
-      text-align: center;
-      max-width: 840px;
-      margin: 0 auto 30px;
+    .ty-topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
     }
 
-    .tk-logo {
-      width: 118px;
+    .ty-logo {
+      width: 112px;
       height: auto;
-      margin: 0 auto 18px;
     }
 
-    .tk-head h1 {
-      font-size: clamp(2.15rem, 4vw, 3.4rem);
-      color: var(--white);
-      margin: 0 0 12px;
-    }
-
-    .tk-head h1 .rig-e {
-      display: block;
+    .ty-status-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
       color: var(--gold);
+    }
+
+    .ty-status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* Movement 1: Daylight Broadsheet Asymmetric Confirmation Hero (#F5F5F3) */
+    .ty-hero {
+      background: var(--paper);
+      color: var(--ink);
+      padding: clamp(44px, 6vw, 76px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ty-hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: clamp(32px, 5vw, 68px);
+      align-items: center;
+    }
+
+    .ty-hero-left h1 {
+      font-size: clamp(2.2rem, 3.8vw, 3.35rem);
+      color: var(--ink);
+      margin: 0 0 16px;
+    }
+
+    .ty-hero-left h1 .rig-e {
+      display: block;
+      color: var(--gold-ink);
       margin-top: 4px;
     }
 
-    .tk-sub {
-      font-size: 17.5px;
-      line-height: 1.58;
-      color: var(--on-d);
-      margin: 0 auto 22px;
-      max-width: 640px;
+    .ty-hero-lede {
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--body);
+      margin: 0 0 26px;
+      max-width: 560px;
     }
 
-    /* Dual-Host Confirmed Pill-Free Ledger Bar */
-    .tk-hosts-bar {
+    .ty-cal-links {
+      display: none;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .ty-cal-btn {
       display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 10px 18px;
+      background: var(--ink);
+      color: var(--white);
+      border-radius: var(--r);
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.18s var(--ease), transform 0.18s var(--ease);
+    }
+
+    .ty-cal-btn:hover {
+      background: #242424;
+      transform: translateY(-2px);
+    }
+
+    .ty-hero-actions {
+      display: flex;
       flex-wrap: wrap;
       align-items: center;
-      justify-content: center;
-      gap: 14px 26px;
-      padding: 12px 22px;
-      border-top: 1px solid var(--line-d);
-      border-bottom: 1px solid var(--line-d);
-      margin: 0 auto 16px;
-      font-size: 15px;
-      color: var(--on-d);
+      gap: 16px 26px;
     }
 
-    .tk-host-avatars {
+    .ty-reschedule-link {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--gold-ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      min-height: 44px;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
     }
 
-    .tk-avatar-stack {
+    /* Right Column: Crisp Appointment Dossier Ledger (#FFFFFF) */
+    .ty-dossier {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 28px;
+    }
+
+    .ty-dossier-hosts {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 16px;
+    }
+
+    .ty-avatar-pair {
       display: inline-flex;
+      flex-shrink: 0;
     }
 
-    .tk-avatar-stack img {
-      width: 34px;
-      height: 34px;
+    .ty-avatar-pair img {
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
       object-fit: cover;
       object-position: center top;
-      border: 1px solid var(--gold);
+      border: 2px solid var(--white);
+      box-shadow: 0 0 0 1px var(--line);
     }
 
-    .tk-avatar-stack img + img {
-      margin-left: -8px;
+    .ty-avatar-pair img + img {
+      margin-left: -12px;
     }
 
-    .tk-cal-links {
-      display: none;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 4px;
+    .ty-dossier-hosts strong {
+      display: block;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--ink);
     }
 
-    .tk-cal-btn {
-      display: inline-flex;
-      align-items: center;
-      min-height: 46px;
-      padding: 8px 16px;
-      border: 1px solid var(--line-d);
-      border-radius: var(--r);
-      background: var(--soft);
-      color: var(--white);
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: border-color 0.18s var(--ease), background-color 0.18s var(--ease);
+    .ty-dossier-hosts span {
+      display: block;
+      font-size: 13.5px;
+      color: var(--muted);
     }
 
-    .tk-cal-btn:hover {
-      border-color: var(--gold);
-      background: #161616;
-    }
-
-    .tk-g {
-      display: grid;
-      grid-template-columns: 1.38fr 0.62fr;
-      gap: 24px;
-      align-items: stretch;
-    }
-
-    .tk-vsl-wrap {
+    .ty-dossier-rows {
       display: flex;
       flex-direction: column;
     }
 
-    .tk-vsl-box {
+    .ty-dossier-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+
+    .ty-dossier-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .ty-dossier-row span:first-child {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .ty-dossier-row strong {
+      color: var(--ink);
+      text-align: right;
+    }
+
+    /* Movement 2: Obsidian Cinema Briefing + 3x3 Chapter Matrix (#000000) */
+    .ty-theater {
+      background: var(--black);
+      color: var(--white);
+      padding: clamp(56px, 6.5vw, 88px) 0;
+      border-bottom: 1px solid var(--line-d);
+    }
+
+    .ty-theater-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .ty-theater-head h2 {
+      font-size: clamp(1.85rem, 3vw, 2.55rem);
+      color: var(--white);
+    }
+
+    .ty-theater-head h2 .rig-e {
+      color: var(--gold);
+    }
+
+    .ty-now-playing {
+      max-width: 440px;
+      font-size: 15px;
+      color: var(--on-d);
+      border-left: 1px solid var(--gold);
+      padding-left: 14px;
+    }
+
+    .ty-now-playing strong {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 2px;
+    }
+
+    .ty-cinema-box {
       position: relative;
       aspect-ratio: 16 / 9;
+      max-height: 540px;
+      width: 100%;
       background: var(--soft);
       border: 1px solid var(--line-d);
       border-radius: var(--r);
@@ -415,17 +538,17 @@
       cursor: pointer;
     }
 
-    .tk-vsl-box video {
+    .ty-cinema-box video {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
 
-    .tk-vsl-overlay {
+    .ty-cinema-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(0, 0, 0, 0.34);
+      background: rgba(0, 0, 0, 0.36);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -434,14 +557,14 @@
       transition: opacity 0.2s var(--ease);
     }
 
-    .tk-vsl-overlay.is-hidden {
+    .ty-cinema-overlay.is-hidden {
       opacity: 0;
       pointer-events: none;
     }
 
-    .tk-play-gold {
-      width: 74px;
-      height: 74px;
+    .ty-play-gold {
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
       background: var(--gold);
       color: #111111;
@@ -450,17 +573,17 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
       transition: transform 0.18s var(--ease);
     }
 
-    .tk-vsl-box:hover .tk-play-gold {
+    .ty-cinema-box:hover .ty-play-gold {
       transform: scale(1.04);
     }
 
-    .tk-vsl-pill {
+    .ty-cinema-pill {
       padding: 6px 14px;
-      background: rgba(0, 0, 0, 0.84);
+      background: rgba(0, 0, 0, 0.85);
       border: 1px solid var(--line-d);
       border-radius: var(--r);
       font-size: 13.5px;
@@ -468,276 +591,237 @@
       color: var(--white);
     }
 
-    /* Live Video Progress Hairline + Active Chapter Key Takeaway */
-    .tk-video-progress {
+    .ty-progress-track {
       width: 100%;
       height: 2px;
       background: var(--line-d);
-      margin-top: 10px;
-      overflow: hidden;
+      margin: 12px 0 28px;
     }
 
-    .tk-video-progress-fill {
+    .ty-progress-fill {
       height: 100%;
       width: 0%;
       background: var(--gold);
       transition: width 0.2s linear;
     }
 
-    .tk-active-takeaway {
-      margin-top: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--line-d);
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-      font-size: 15px;
-      color: var(--on-d);
-    }
-
-    .tk-active-takeaway strong {
-      color: var(--gold);
-      white-space: nowrap;
-      font-size: 13px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    .tk-chapters {
-      background: var(--soft);
-      border: 1px solid var(--line-d);
-      border-radius: var(--r);
-      padding: 18px 20px;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .tk-chapters-title {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--on-d-m);
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line-d);
-      margin: 0 0 6px;
-    }
-
-    .tk-chapter-btn {
-      width: 100%;
-      min-height: 44px;
-      background: none;
-      border: none;
-      border-bottom: 1px solid var(--line-d);
-      padding: 9px 4px;
+    /* 3x3 Architectural Chapter Matrix (1px Hairlines) */
+    .ty-chapter-matrix {
       display: grid;
-      grid-template-columns: 28px 1fr auto;
-      gap: 10px;
-      align-items: center;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--line-d);
+      border-left: 1px solid var(--line-d);
+    }
+
+    .ty-ch-cell {
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--line-d);
+      border-bottom: 1px solid var(--line-d);
+      padding: 16px 18px;
       text-align: left;
       color: var(--on-d);
       font-family: var(--font-sans);
-      font-size: 14px;
-      font-weight: 600;
       cursor: pointer;
-      transition: color 0.16s var(--ease);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: background-color 0.18s var(--ease), color 0.18s var(--ease);
     }
 
-    .tk-chapter-btn:last-child {
-      border-bottom: none;
+    .ty-ch-cell:hover {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--white);
     }
 
-    .tk-chapter-btn:hover,
-    .tk-chapter-btn.is-active {
-      color: var(--gold);
+    .ty-ch-cell.is-active {
+      background: rgba(201, 168, 106, 0.12);
     }
 
-    .tk-ch-num {
-      font-family: var(--font-serif);
-      font-style: italic;
-      color: var(--gold);
-      font-size: 14.5px;
-    }
-
-    .tk-ch-time {
+    .ty-ch-cell-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       font-size: 12.5px;
-      color: var(--on-d-m);
+      color: var(--gold);
       font-variant-numeric: tabular-nums;
     }
 
-    /* ==========================================================================
-       SECTION 2: CREATIVE INTERACTIVE PRE-CALL SNAPSHOT + HAIRLINE CHECKLIST
-       ========================================================================== */
-    .tk-prep-band {
-      background: var(--paper);
+    .ty-ch-cell-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    /* Movement 3: Horizontal 1 -> 2 -> 3 Readiness Track (#FFFFFF) */
+    .ty-track-band {
+      background: var(--white);
       color: var(--ink);
-      padding: clamp(60px, 6.5vw, 92px) 0;
+      padding: clamp(56px, 6.5vw, 88px) 0;
       border-bottom: 1px solid var(--line);
     }
 
-    .tk-prep-grid {
-      display: grid;
-      grid-template-columns: 0.48fr 0.52fr;
-      gap: clamp(32px, 5vw, 68px);
-      align-items: start;
+    .ty-track-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      margin-bottom: 40px;
     }
 
-    .tk-snap-box {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: var(--r);
-      padding: 28px;
-    }
-
-    .tk-snap-box h2 {
-      font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+    .ty-track-head h2 {
+      font-size: clamp(1.85rem, 2.9vw, 2.5rem);
       color: var(--ink);
-      margin-bottom: 8px;
     }
 
-    .tk-snap-box h2 .rig-e {
+    .ty-track-head h2 .rig-e {
       color: var(--gold-ink);
     }
 
-    .tk-snap-sub {
-      font-size: 15.5px;
+    .ty-track-head p {
+      margin: 0;
+      max-width: 460px;
+      font-size: 16px;
       color: var(--body);
-      margin: 0 0 22px;
     }
 
-    .tk-snap-row {
-      margin-bottom: 16px;
+    .ty-track-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(24px, 3.5vw, 48px);
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
     }
 
-    .tk-snap-row label {
+    .ty-track-step {
+      position: relative;
+      padding-left: 50px;
+    }
+
+    .ty-track-ghost {
+      position: absolute;
+      left: 0;
+      top: -4px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 34px;
+      line-height: 1;
+      color: rgba(10, 10, 10, 0.14);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ty-track-step h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 0 0 6px;
+    }
+
+    .ty-track-step p {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.6;
+      color: var(--body);
+    }
+
+    /* Movement 4: Interactive 60-Second Call Prep Builder (#F5F5F3) */
+    .ty-snap-band {
+      background: var(--paper);
+      color: var(--ink);
+      padding: clamp(52px, 6vw, 80px) 0;
+    }
+
+    .ty-snap-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(28px, 4.5vw, 60px);
+      align-items: center;
+    }
+
+    .ty-snap-controls {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .ty-snap-field label {
       display: block;
       font-size: 13.5px;
       font-weight: 700;
       color: var(--ink);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
-    .tk-snap-row select {
+    .ty-snap-field select {
       width: 100%;
       min-height: 46px;
       padding: 8px 12px;
       font-family: var(--font-sans);
       font-size: 15.5px;
       color: var(--ink);
-      background: var(--paper);
+      background: var(--white);
       border: 1px solid var(--line);
       border-radius: var(--r);
     }
 
-    .tk-snap-output {
-      margin-top: 20px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
+    .ty-snap-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 28px;
     }
 
-    .tk-snap-output strong {
-      display: block;
-      font-size: 14px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold-ink);
-      margin-bottom: 6px;
-    }
-
-    .tk-snap-output p {
-      margin: 0 0 16px;
-      font-size: 15.5px;
-      line-height: 1.58;
+    .ty-snap-card h2 {
+      font-size: clamp(1.55rem, 2.3vw, 2rem);
       color: var(--ink);
+      margin: 0 0 10px;
     }
 
-    .tk-copy-btn {
+    .ty-snap-card h2 .rig-e {
+      color: var(--gold-ink);
+    }
+
+    .ty-snap-card p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--body);
+      margin: 0 0 20px;
+    }
+
+    .ty-copy-btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       min-height: 46px;
-      padding: 8px 16px;
+      padding: 8px 18px;
       background: var(--ink);
       color: var(--white);
       border: none;
       border-radius: var(--r);
       font-family: var(--font-sans);
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 700;
       cursor: pointer;
     }
 
-    .tk-copy-btn:hover {
-      background: #222222;
-    }
-
-    .tk-checklist-head h2 {
-      font-size: clamp(1.75rem, 2.6vw, 2.3rem);
-      color: var(--ink);
-      margin-bottom: 10px;
-    }
-
-    .tk-checklist-head p {
-      font-size: 16.5px;
-      color: var(--body);
-      margin: 0 0 24px;
-    }
-
-    .tk-prep-list {
-      border-top: 1px solid var(--line);
-      margin-bottom: 24px;
-    }
-
-    .tk-prep-row {
-      position: relative;
-      padding: 20px 0 20px 52px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .tk-prep-ghost {
-      position: absolute;
-      left: 0;
-      top: 15px;
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 32px;
-      line-height: 1;
-      color: rgba(10, 10, 10, 0.14);
-      font-variant-numeric: tabular-nums;
-      pointer-events: none;
-    }
-
-    .tk-prep-row h3 {
-      font-size: 17.5px;
-      font-weight: 800;
-      color: var(--ink);
-      margin: 0 0 4px;
-    }
-
-    .tk-prep-row p {
-      margin: 0;
-      font-size: 15.5px;
-      color: var(--body);
-    }
-
-    .tk-reschedule-note {
-      font-size: 15px;
-      color: var(--body);
-    }
-
-    .tk-reschedule-link {
-      display: inline-flex;
-      align-items: center;
-      min-height: 44px;
-      color: var(--gold-ink);
-      font-weight: 700;
-      text-decoration: underline;
+    .ty-copy-btn:hover {
+      background: #242424;
     }
 
     @media (max-width: 960px) {
-      .tk-g,
-      .tk-prep-grid {
+      .ty-hero-grid,
+      .ty-chapter-matrix,
+      .ty-track-grid,
+      .ty-snap-grid {
         grid-template-columns: 1fr;
+      }
+      .ty-chapter-matrix {
+        border-left: none;
+      }
+      .ty-ch-cell {
+        border-right: none;
       }
     }
   </style>
@@ -746,81 +830,148 @@
   <div class="rig-grain" aria-hidden="true"></div>
   <div class="rig-scroll-bar" id="rigScrollBar" aria-hidden="true"></div>
 
-  <section class="tk">
-    <div class="rig-wrap">
-      <header class="tk-head">
-        <img src="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/rig-logo-nav.webp" width="118" height="41" alt="The Real Insurance Group" class="tk-logo" />
+  <header class="ty-topbar">
+    <div class="rig-wrap ty-topbar-inner">
+      <img src="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/rig-logo-nav.webp" width="112" height="39" alt="The Real Insurance Group" class="ty-logo" />
+      <span class="ty-status-tag"><span class="ty-status-dot" aria-hidden="true"></span>Session Confirmed</span>
+    </div>
+  </header>
+
+  <section class="ty-hero">
+    <div class="rig-wrap ty-hero-grid">
+      <div class="ty-hero-left">
         <h1 class="rig-h rig-stagger-1">
-          You're On Johnny &amp; Javier's Calendar.
-          <span class="rig-e">Watch This Before Your Call.</span>
+          You're On The Calendar
+          <span class="rig-e">With Johnny &amp; Javier.</span>
         </h1>
-        <p class="tk-sub rig-stagger-2">
-          Your session is confirmed. This 7-minute briefing answers what agents and agency owners ask most before we meet, so we can spend the whole call on your numbers.
+        <p class="ty-hero-lede rig-stagger-2">
+          Your confirmation details and meeting link are in your inbox. Take 7 minutes to watch the briefing below before we meet so we can spend the full call on your numbers.
         </p>
 
-        <div class="tk-hosts-bar rig-stagger-2">
-          <div class="tk-host-avatars">
-            <span class="tk-avatar-stack">
-              <img src="https://javmartz04-ship-it.github.io/rig-book-a-call-vsl/assets/johnny-steeple-color.webp" width="34" height="34" alt="Johnny Brock" />
-              <img src="https://javmartz04-ship-it.github.io/rig-book-a-call-vsl/assets/team-javier.webp" width="34" height="34" alt="Javier Martinez" />
+        <div class="ty-cal-links" id="verifiedCalLinks">
+          <a id="googleCalLink" class="ty-cal-btn" href="#google" target="_blank" rel="noopener noreferrer">+ Google Calendar</a>
+          <a id="appleCalLink" class="ty-cal-btn" href="#apple" download="trig-strategy-call.ics">+ Apple / iCal (.ics)</a>
+          <a id="outlookCalLink" class="ty-cal-btn" href="#outlook" target="_blank" rel="noopener noreferrer">+ Outlook Calendar</a>
+        </div>
+
+        <div class="ty-hero-actions rig-stagger-3">
+          <a href="#briefing" class="rig-btn rig-btn-gold">
+            <span>Watch 7-Min Pre-Call Briefing</span>
+            <span class="rig-btn-arrow" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M4 9l4 4 4-4"/></svg>
             </span>
-            <span><strong>Hosts:</strong> Johnny Brock &amp; Javier Martinez</span>
-          </div>
-          <span id="metaTime"><strong>Time:</strong> Sent via SMS &amp; Email</span>
+          </a>
+          <a id="rescheduleLink" href="index.html" class="ty-reschedule-link">Need a different time? Reschedule &rarr;</a>
         </div>
+      </div>
 
-        <div class="tk-cal-links" id="verifiedCalLinks">
-          <a id="googleCalLink" class="tk-cal-btn" href="#google" target="_blank" rel="noopener noreferrer">+ Google Calendar</a>
-          <a id="appleCalLink" class="tk-cal-btn" href="#apple" download="trig-strategy-call.ics">+ Apple / iCal (.ics)</a>
-          <a id="outlookCalLink" class="tk-cal-btn" href="#outlook" target="_blank" rel="noopener noreferrer">+ Outlook Calendar</a>
-        </div>
-      </header>
-
-      <div class="tk-g rig-stagger-3">
-        <div class="tk-vsl-wrap">
-          <div class="tk-vsl-box" id="bookedVslBox">
-            <video id="bookedVslVideo" playsinline preload="metadata" poster="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/booked-poster.webp" src="https://therealinsurancegroup.com/assets/video/booked-vsl.mp4"></video>
-            <div class="tk-vsl-overlay" id="bookedVslOverlay">
-              <button type="button" class="tk-play-gold" id="bookedPlayBtn" aria-label="Play pre-call briefing video">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20" /></svg>
-              </button>
-              <span class="tk-vsl-pill">Watch Before Your Call &middot; 7 Min</span>
-            </div>
-          </div>
-
-          <div class="tk-video-progress" aria-hidden="true">
-            <div class="tk-video-progress-fill" id="videoProgressFill"></div>
-          </div>
-
-          <div class="tk-active-takeaway">
-            <strong>Now Playing</strong>
-            <span id="activeChapterTakeaway">Click play or choose any question on the right to jump straight to that answer.</span>
+      <aside class="ty-dossier rig-stagger-2" aria-label="Appointment summary">
+        <div class="ty-dossier-hosts">
+          <span class="ty-avatar-pair">
+            <img src="https://javmartz04-ship-it.github.io/rig-book-a-call-vsl/assets/johnny-steeple-color.webp" width="48" height="48" alt="Johnny Brock" />
+            <img src="https://javmartz04-ship-it.github.io/rig-book-a-call-vsl/assets/team-javier.webp" width="48" height="48" alt="Javier Martinez" />
+          </span>
+          <div>
+            <strong>Johnny Brock &amp; Javier Martinez</strong>
+            <span>Founder &amp; CEO &middot; CMO &amp; Builds Lead</span>
           </div>
         </div>
 
-        <aside class="tk-chapters" aria-label="Jump to a question">
-          <h2 class="tk-chapters-title">Jump To A Question</h2>
-          <button type="button" class="tk-chapter-btn" data-seek="38" data-note="How Johnny & Javier audit your territory, ad spend, and follow-up pipeline live."><span class="tk-ch-num">01</span><span>What We'll Look At On The Call</span><span class="tk-ch-time">0:38</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="80" data-note="Daily training calls, scripts, and objection handling for solo agents and downlines."><span class="tk-ch-num">02</span><span>How Would You Train My Agents?</span><span class="tk-ch-time">1:20</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="147" data-note="How carrier contracting and hierarchy alignment work cleanly without disrupting your book."><span class="tk-ch-num">03</span><span>How Does The Contract Move Work?</span><span class="tk-ch-time">2:27</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="190" data-note="Your comp, renewals, and existing book of business remain yours."><span class="tk-ch-num">04</span><span>What About My Comp And My Book?</span><span class="tk-ch-time">3:10</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="252" data-note="How ad budgets are structured so you own your own data and lead flow."><span class="tk-ch-num">05</span><span>Who Pays For The Ads?</span><span class="tk-ch-time">4:12</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="282" data-note="Real performance guardrails and what happens if campaigns need adjustment."><span class="tk-ch-num">06</span><span>What If It Doesn't Work?</span><span class="tk-ch-time">4:42</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="309" data-note="Clean release terms and zero lock-in traps if your agency ever changes direction."><span class="tk-ch-num">07</span><span>What If My Agency Wants To Leave Later?</span><span class="tk-ch-time">5:09</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="353" data-note="CMS-aligned ad creative, TPMO disclosures, and clean Medicare compliance."><span class="tk-ch-num">08</span><span>Is The Marketing Compliant?</span><span class="tk-ch-time">5:53</span></button>
-          <button type="button" class="tk-chapter-btn" data-seek="369" data-note="The 3 rough numbers to have handy so we can give you real territory math."><span class="tk-ch-num">09</span><span>What To Bring</span><span class="tk-ch-time">6:09</span></button>
-        </aside>
+        <div class="ty-dossier-rows">
+          <div class="ty-dossier-row">
+            <span>Scheduled Time</span>
+            <strong id="metaTime">Sent via SMS &amp; Email</strong>
+          </div>
+          <div class="ty-dossier-row">
+            <span>Session Format</span>
+            <strong>1-on-1 Screen-Share (45 Min)</strong>
+          </div>
+          <div class="ty-dossier-row">
+            <span>Priority Focus</span>
+            <strong id="focusSummaryLabel">Paid Ads &amp; Territory CPL</strong>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="ty-theater" id="briefing" aria-labelledby="briefingHeading">
+    <div class="rig-wrap">
+      <div class="ty-theater-head">
+        <h2 id="briefingHeading" class="rig-h">
+          Watch This Before We Meet
+          <span class="rig-e">(Saves 20 Minutes On The Call).</span>
+        </h2>
+        <div class="ty-now-playing">
+          <strong>Active Chapter</strong>
+          <span id="activeChapterTakeaway">Press play or select any question below to jump straight to that answer.</span>
+        </div>
+      </div>
+
+      <div class="ty-cinema-box" id="bookedVslBox">
+        <video id="bookedVslVideo" playsinline preload="metadata" poster="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/booked-poster.webp" src="https://therealinsurancegroup.com/assets/video/booked-vsl.mp4"></video>
+        <div class="ty-cinema-overlay" id="bookedVslOverlay">
+          <button type="button" class="ty-play-gold" id="bookedPlayBtn" aria-label="Play pre-call briefing video">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20" /></svg>
+          </button>
+          <span class="ty-cinema-pill">Watch Before Your Call &middot; 7 Min</span>
+        </div>
+      </div>
+
+      <div class="ty-progress-track" aria-hidden="true">
+        <div class="ty-progress-fill" id="videoProgressFill"></div>
+      </div>
+
+      <div class="ty-chapter-matrix" aria-label="Jump to a question">
+        <button type="button" class="ty-ch-cell" data-seek="38" data-note="How Johnny & Javier audit your territory, ad spend, and follow-up pipeline live."><span class="ty-ch-cell-top"><span>01</span><span>0:38</span></span><span class="ty-ch-cell-title">What We'll Look At On The Call</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="80" data-note="Daily training calls, scripts, and objection handling for solo agents and downlines."><span class="ty-ch-cell-top"><span>02</span><span>1:20</span></span><span class="ty-ch-cell-title">How Would You Train My Agents?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="147" data-note="How carrier contracting and hierarchy alignment work cleanly without disrupting your book."><span class="ty-ch-cell-top"><span>03</span><span>2:27</span></span><span class="ty-ch-cell-title">How Does The Contract Move Work?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="190" data-note="Your comp, renewals, and existing book of business remain yours."><span class="ty-ch-cell-top"><span>04</span><span>3:10</span></span><span class="ty-ch-cell-title">What About My Comp And My Book?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="252" data-note="How ad budgets are structured so you own your own data and lead flow."><span class="ty-ch-cell-top"><span>05</span><span>4:12</span></span><span class="ty-ch-cell-title">Who Pays For The Ads?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="282" data-note="Real performance guardrails and what happens if campaigns need adjustment."><span class="ty-ch-cell-top"><span>06</span><span>4:42</span></span><span class="ty-ch-cell-title">What If It Doesn't Work?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="309" data-note="Clean release terms and zero lock-in traps if your agency ever changes direction."><span class="ty-ch-cell-top"><span>07</span><span>5:09</span></span><span class="ty-ch-cell-title">What If My Agency Wants To Leave Later?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="353" data-note="CMS-aligned ad creative, TPMO disclosures, and clean Medicare compliance."><span class="ty-ch-cell-top"><span>08</span><span>5:53</span></span><span class="ty-ch-cell-title">Is The Marketing Compliant?</span></button>
+        <button type="button" class="ty-ch-cell" data-seek="369" data-note="The 3 rough numbers to have handy so we can give you real territory math."><span class="ty-ch-cell-top"><span>09</span><span>6:09</span></span><span class="ty-ch-cell-title">What To Bring</span></button>
       </div>
     </div>
   </section>
 
-  <section class="tk-prep-band">
-    <div class="rig-wrap tk-prep-grid">
-      <div class="tk-snap-box rig-reveal">
-        <h2 class="rig-h">60-Second <span class="rig-e">Call Prep Snapshot</span></h2>
-        <p class="tk-snap-sub">Optional: dial in your rough baseline below so you know the exact numbers Johnny and Javier will benchmark with you.</p>
+  <section class="ty-track-band" aria-labelledby="readyHeading">
+    <div class="rig-wrap">
+      <div class="ty-track-head rig-reveal">
+        <h2 id="readyHeading" class="rig-h">
+          Three Things To Have Handy
+          <span class="rig-e">Before We Dial In.</span>
+        </h2>
+        <p>No spreadsheets or formal decks needed. Rough numbers let us model your real territory math in minutes.</p>
+      </div>
 
-        <div class="tk-snap-row">
+      <div class="ty-track-grid rig-reveal">
+        <div class="ty-track-step">
+          <span class="ty-track-ghost" aria-hidden="true">01</span>
+          <h3>Last 90-Day Policy Volume</h3>
+          <p>Roughly how many Medicare Advantage, Supplement, or ancillary policies you or your team wrote recently.</p>
+        </div>
+
+        <div class="ty-track-step">
+          <span class="ty-track-ghost" aria-hidden="true">02</span>
+          <h3>Target Counties &amp; Ad Spend</h3>
+          <p>Which states you are licensed in and what you currently spend each month on leads, mailers, or Meta ads.</p>
+        </div>
+
+        <div class="ty-track-step">
+          <span class="ty-track-ghost" aria-hidden="true">03</span>
+          <h3>Join From A Laptop</h3>
+          <p>We share live ad accounts, funnel flows, and Real CRM automations on screen so a desktop view works best.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ty-snap-band" aria-labelledby="snapHeading">
+    <div class="rig-wrap ty-snap-grid rig-reveal">
+      <div class="ty-snap-controls">
+        <div class="ty-snap-field">
           <label for="snapVolume">Current Monthly Medicare Apps</label>
           <select id="snapVolume">
             <option value="under10">Under 10 apps / month</option>
@@ -830,7 +981,7 @@
           </select>
         </div>
 
-        <div class="tk-snap-row">
+        <div class="ty-snap-field">
           <label for="snapBottleneck">Biggest Bottleneck Right Now</label>
           <select id="snapBottleneck">
             <option value="leads" selected>Consistent year-round leads outside AEP</option>
@@ -839,7 +990,7 @@
           </select>
         </div>
 
-        <div class="tk-snap-row">
+        <div class="ty-snap-field">
           <label for="snapGoal">12-Month Target</label>
           <select id="snapGoal">
             <option value="250k">Scale to $250K+ annual production</option>
@@ -847,47 +998,12 @@
             <option value="1m">Build a $1M+ agency &amp; automated downline</option>
           </select>
         </div>
-
-        <div class="tk-snap-output">
-          <strong>Your Session Focus Summary</strong>
-          <p id="snapSummaryText"></p>
-          <button type="button" class="tk-copy-btn" id="copySnapBtn">Copy My Prep Notes</button>
-        </div>
       </div>
 
-      <div class="rig-reveal">
-        <div class="tk-checklist-head">
-          <h2 class="rig-h">What To Have Ready <span class="rig-e">For Our Call.</span></h2>
-          <p>No slide deck required. Keep these rough numbers in mind so we skip guesswork and give you real territory math.</p>
-        </div>
-
-        <div class="tk-prep-list">
-          <div class="tk-prep-row">
-            <span class="tk-prep-ghost" aria-hidden="true">01</span>
-            <h3>Last 90-Day Policy Volume &amp; Close Rate</h3>
-            <p>Roughly how many Medicare Advantage, Supplement, or ancillary applications you or your agents wrote recently.</p>
-          </div>
-          <div class="tk-prep-row">
-            <span class="tk-prep-ghost" aria-hidden="true">02</span>
-            <h3>Primary Target Counties &amp; Licensed States</h3>
-            <p>Where you are licensed and want Javier to model paid Medicare lead flow first.</p>
-          </div>
-          <div class="tk-prep-row">
-            <span class="tk-prep-ghost" aria-hidden="true">03</span>
-            <h3>Current Lead Spend &amp; CRM Setup</h3>
-            <p>What you spend monthly on vendors, mailers, or Meta ads today, and whether you already run GoHighLevel.</p>
-          </div>
-          <div class="tk-prep-row">
-            <span class="tk-prep-ghost" aria-hidden="true">04</span>
-            <h3>Quiet Environment At A Desk</h3>
-            <p>We share live ad accounts, funnel numbers, and Real CRM workflows on screen, so joining from a laptop works best.</p>
-          </div>
-        </div>
-
-        <div class="tk-reschedule-note">
-          Need to adjust your time? Use the link in your confirmation SMS/email, or:<br />
-          <a id="rescheduleLink" href="index.html" class="tk-reschedule-link">Pick a different slot on the calendar &rarr;</a>
-        </div>
+      <div class="ty-snap-card">
+        <h2 id="snapHeading" class="rig-h">60-Second <span class="rig-e">Session Brief</span></h2>
+        <p id="snapSummaryText"></p>
+        <button type="button" class="ty-copy-btn" id="copySnapBtn">Copy My Prep Notes</button>
       </div>
     </div>
   </section>
@@ -1003,13 +1119,27 @@
       })();
   
 
-      // Synced Video Player + Live Progress + Active Chapter Highlighting
+      var qp = new URLSearchParams(window.location.search || '');
+
+      // Reflect Step 1 Session Focus Selection
+      var FOCUS_NAMES = {
+        traffic: 'Paid Ads & Territory CPL',
+        crm: 'GHL & Speed-to-Lead Backend',
+        agency: 'Agency Scaling & Hierarchy'
+      };
+      var focusParam = qp.get('focus') || 'traffic';
+      var focusLabelEl = document.getElementById('focusSummaryLabel');
+      if (focusLabelEl && FOCUS_NAMES[focusParam]) {
+        focusLabelEl.textContent = FOCUS_NAMES[focusParam];
+      }
+
+      // Cinema Video + 3x3 Chapter Matrix Sync
       var box = document.getElementById('bookedVslBox');
       var video = document.getElementById('bookedVslVideo');
       var overlay = document.getElementById('bookedVslOverlay');
       var fill = document.getElementById('videoProgressFill');
       var takeawayEl = document.getElementById('activeChapterTakeaway');
-      var chapters = Array.prototype.slice.call(document.querySelectorAll('.tk-chapter-btn'));
+      var chapters = Array.prototype.slice.call(document.querySelectorAll('.ty-ch-cell'));
 
       function setActiveChapter(btn) {
         chapters.forEach(function (b) { b.classList.toggle('is-active', b === btn); });
@@ -1052,38 +1182,26 @@
         });
       });
 
-      // Interactive 60-Second Pre-Call Snapshot
+      // Interactive 60-Second Call Prep Snapshot
       var volEl = document.getElementById('snapVolume');
       var botEl = document.getElementById('snapBottleneck');
       var goalEl = document.getElementById('snapGoal');
       var sumEl = document.getElementById('snapSummaryText');
       var copyBtn = document.getElementById('copySnapBtn');
 
-      var VOL_LABEL = {
-        under10: 'under 10 apps/mo',
-        '10to25': '10-25 apps/mo',
-        '25to50': '25-50 apps/mo',
-        '50plus': '50+ apps/mo'
-      };
+      var VOL_LABEL = { under10: 'under 10 apps/mo', '10to25': '10-25 apps/mo', '25to50': '25-50 apps/mo', '50plus': '50+ apps/mo' };
       var BOT_PLAN = {
         leads: 'Javier will benchmark $5-$8 CPL Meta flow in your licensed counties so you have year-round volume outside AEP.',
         followup: 'we will map out 1-minute speed-to-lead SMS, calendar routing, and 90-day automated follow-up inside Real CRM.',
         team: 'Johnny will walk through agent onboarding, daily sales coaching, and repeatable appointment flow for your downline.'
       };
-      var GOAL_LABEL = {
-        '250k': '$250K+ annual production',
-        '500k': 'doubling agency volume ($500K+)',
-        '1m': '$1M+ agency scale'
-      };
+      var GOAL_LABEL = { '250k': '$250K+ annual production', '500k': 'doubling agency volume ($500K+)', '1m': '$1M+ agency scale' };
 
       function updateSnapshot() {
         if (!volEl || !botEl || !goalEl || !sumEl) return;
-        var text = 'At ' + VOL_LABEL[volEl.value] + ' aiming for ' + GOAL_LABEL[goalEl.value] + ', ' + BOT_PLAN[botEl.value];
-        sumEl.textContent = text;
+        sumEl.textContent = 'At ' + VOL_LABEL[volEl.value] + ' aiming for ' + GOAL_LABEL[goalEl.value] + ', ' + BOT_PLAN[botEl.value];
         try {
-          localStorage.setItem('rig_precall_snap', JSON.stringify({
-            volume: volEl.value, bottleneck: botEl.value, goal: goalEl.value
-          }));
+          localStorage.setItem('rig_precall_snap', JSON.stringify({ volume: volEl.value, bottleneck: botEl.value, goal: goalEl.value }));
         } catch (e) {}
       }
 
@@ -1114,7 +1232,6 @@
       }
 
       // Parameter-Preserving Reschedule Link & Verified-Timestamp Calendar Buttons
-      var qp = new URLSearchParams(window.location.search || '');
       var bookBase = TRIGRouteResolver.resolveGhlNextStepUrl('index.html', CONFIG.BOOK_PATH, '');
       var resEl = document.getElementById('rescheduleLink');
       if (resEl) resEl.href = TRIGRouteResolver.preserveQueryParams(bookBase);
@@ -1144,7 +1261,7 @@
             weekday: 'short', month: 'short', day: 'numeric', year: 'numeric',
             hour: 'numeric', minute: '2-digit', timeZone: tz, timeZoneName: 'short'
           }).format(parsed);
-          if (metaTime) metaTime.innerHTML = '<strong>Time:</strong> ' + fmt;
+          if (metaTime) metaTime.textContent = fmt;
         } catch (e) {}
 
         function stamp(d) {
