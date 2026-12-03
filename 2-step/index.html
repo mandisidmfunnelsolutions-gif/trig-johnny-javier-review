@@ -304,11 +304,11 @@
 
     .rig-book-rail {
       background: var(--black);
-      padding: clamp(28px, 3.2vw, 44px) clamp(24px, 3.5vw, 48px);
+      padding: clamp(28px, 3.2vw, 44px) clamp(24px, 3.2vw, 44px);
       display: flex;
       flex-direction: column;
-      justify-content: flex-start;
-      gap: 24px;
+      justify-content: space-between;
+      gap: 22px;
       border-right: 1px solid var(--line-d);
     }
 
@@ -322,32 +322,32 @@
     }
 
     .rig-nav-logo {
-      width: 116px;
+      width: 128px;
       height: auto;
     }
 
     .rig-session-meta {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 600;
       color: var(--gold);
       text-align: right;
     }
 
     .rig-book-rail h1 {
-      font-size: clamp(2.05rem, 3.1vw, 2.85rem);
+      font-size: clamp(2.3rem, 3.5vw, 3.25rem);
       color: var(--white);
-      margin: 0 0 12px;
+      margin: 0 0 14px;
     }
 
     .rig-book-rail h1 .rig-e {
       display: block;
       color: var(--gold);
-      margin-top: 3px;
+      margin-top: 4px;
     }
 
     .rig-book-lead {
-      font-size: 16.5px;
-      line-height: 1.58;
+      font-size: 17.5px;
+      line-height: 1.56;
       color: var(--on-d);
       margin: 0;
     }
@@ -356,7 +356,7 @@
     .rig-hosts-pair {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 18px;
       padding-top: 20px;
       border-top: 1px solid var(--line-d);
     }
@@ -368,7 +368,7 @@
     }
 
     .rig-host-photo {
-      aspect-ratio: 1 / 1;
+      aspect-ratio: 4 / 4.1;
       border: 1px solid var(--line-d);
       border-radius: var(--r);
       overflow: hidden;
@@ -389,7 +389,7 @@
 
     .rig-host-info strong {
       display: block;
-      font-size: 16px;
+      font-size: 17.5px;
       font-weight: 800;
       color: var(--white);
       line-height: 1.25;
@@ -397,21 +397,21 @@
 
     .rig-host-info span {
       display: block;
-      font-size: 13.5px;
+      font-size: 14px;
       color: var(--on-d-m);
       line-height: 1.4;
-      margin-top: 2px;
+      margin-top: 3px;
     }
 
     /* Interactive Session Focus Tabs */
     .rig-focus-block {
       border-top: 1px solid var(--line-d);
       border-bottom: 1px solid var(--line-d);
-      padding: 18px 0;
+      padding: 20px 0;
     }
 
     .rig-focus-prompt {
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 700;
       color: var(--on-d-m);
       margin: 0 0 12px;
@@ -420,19 +420,19 @@
     .rig-focus-tabs {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 10px;
+      margin-bottom: 14px;
     }
 
     .rig-focus-tab {
-      min-height: 44px;
-      padding: 8px 14px;
+      min-height: 46px;
+      padding: 9px 15px;
       border: 1px solid var(--line-d);
       border-radius: var(--r);
       background: transparent;
       color: var(--on-d);
       font-family: var(--font-sans);
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 600;
       cursor: pointer;
       transition: border-color 0.18s var(--ease), background-color 0.18s var(--ease), color 0.18s var(--ease);
@@ -452,29 +452,73 @@
 
     .rig-focus-detail {
       margin: 0;
-      font-size: 15.5px;
-      line-height: 1.55;
+      font-size: 16px;
+      line-height: 1.56;
       color: var(--on-d);
+    }
+
+    /* Complementary 3-Item Agenda Hairline List */
+    .rig-rail-checklist {
+      display: flex;
+      flex-direction: column;
+      border-bottom: 1px solid var(--line-d);
+    }
+
+    .rig-check-row {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      gap: 12px;
+      align-items: baseline;
+      padding: 12px 0;
+      border-top: 1px solid var(--line-d);
+    }
+
+    .rig-check-row:first-child {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    .rig-check-num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .rig-check-row strong {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+
+    .rig-check-row span {
+      display: block;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--on-d-m);
     }
 
     /* Compact Hairline Deliverables */
     .rig-rail-takeaways {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 18px;
     }
 
     .rig-takeaway strong {
       display: block;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 800;
       color: var(--gold);
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
 
     .rig-takeaway span {
       display: block;
-      font-size: 14px;
+      font-size: 14.5px;
       line-height: 1.48;
       color: var(--on-d-m);
     }
@@ -482,16 +526,19 @@
     /* Right Booking Canvas (Tight Padding, Calendar Fills Space) */
     .rig-book-canvas {
       background: var(--paper);
-      padding: clamp(20px, 2.6vw, 36px);
+      padding: clamp(16px, 2vw, 24px);
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: space-between;
     }
 
     .rig-cal-frame {
       width: 100%;
-      max-width: 720px;
-      margin: 0 auto;
+      max-width: 100%;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
     }
 
     .rig-cal-ledger-bar {
@@ -501,8 +548,8 @@
       gap: 8px 18px;
       padding: 0 0 12px;
       border-bottom: 1px solid var(--line);
-      margin-bottom: 16px;
-      font-size: 14.5px;
+      margin-bottom: 14px;
+      font-size: 15px;
       color: var(--body);
     }
 
@@ -514,13 +561,14 @@
     .rig-cal-card {
       position: relative;
       width: 100%;
-      min-height: 780px;
+      flex: 1 1 auto;
+      min-height: 800px;
       height: auto !important;
       overflow: visible !important;
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: var(--r);
-      padding: 18px 14px 24px;
+      padding: 16px 14px 20px;
     }
 
     .rig-cal-skeleton {
@@ -556,11 +604,32 @@
       to { transform: rotate(360deg); }
     }
 
-    .rig-cal-foot-note {
-      margin: 12px 0 0;
+    .rig-cal-subbar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .rig-cal-subitem strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .rig-cal-subitem span {
+      display: block;
       font-size: 14px;
+      line-height: 1.42;
       color: var(--muted);
-      text-align: center;
+    }
+
+    @media (max-width: 640px) {
+      .rig-cal-subbar { grid-template-columns: 1fr; gap: 10px; }
     }
 
     /* ==========================================================================
@@ -622,14 +691,14 @@
     .rig-ledger-band {
       background: var(--white);
       color: var(--ink);
-      padding: clamp(56px, 6.5vw, 88px) 0;
+      padding: clamp(48px, 5.5vw, 72px) 0;
       border-bottom: 1px solid var(--line);
     }
 
     .rig-ledger-grid {
       display: grid;
-      grid-template-columns: 0.42fr 0.58fr;
-      gap: clamp(28px, 4.5vw, 64px);
+      grid-template-columns: 0.44fr 0.56fr;
+      gap: clamp(28px, 4.5vw, 60px);
       align-items: start;
     }
 
@@ -638,9 +707,9 @@
     }
 
     .rig-ledger-left h2 {
-      font-size: clamp(1.85rem, 2.9vw, 2.5rem);
+      font-size: clamp(2.05rem, 3.2vw, 2.75rem);
       color: var(--ink);
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .rig-ledger-left h2 .rig-e {
@@ -648,7 +717,7 @@
     }
 
     .rig-ledger-left p {
-      font-size: 16.5px;
+      font-size: 17.5px;
       color: var(--body);
       margin: 0 0 24px;
     }
@@ -656,9 +725,9 @@
     .rig-margin-note {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: 16px;
+      font-size: 17px;
       color: var(--gold-ink);
-      padding: 12px 0 12px 16px;
+      padding: 14px 0 14px 16px;
       border-left: 1px solid var(--gold-ink);
       margin: 0 0 28px;
     }
@@ -672,14 +741,14 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 16px;
-      padding: 14px 0;
+      padding: 16px 0;
       border-bottom: 1px solid var(--line);
     }
 
     .rig-stat-val {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: 25px;
+      font-size: 30px;
       color: var(--gold-ink);
       font-variant-numeric: tabular-nums;
       white-space: nowrap;
@@ -816,14 +885,38 @@
         </p>
       </div>
 
+      <div class="rig-rail-checklist rig-stagger-3" aria-label="45-minute session breakdown">
+        <div class="rig-check-row">
+          <span class="rig-check-num">01</span>
+          <div>
+            <strong>Live Territory &amp; CPL Math</strong>
+            <span>See current ad demand, cost-per-lead benchmarks, and close capacity in your target states.</span>
+          </div>
+        </div>
+        <div class="rig-check-row">
+          <span class="rig-check-num">02</span>
+          <div>
+            <strong>Real CRM Follow-Up Audit</strong>
+            <span>Walk through your current lead speed, dial cadence, and retention leakage screen-by-screen.</span>
+          </div>
+        </div>
+        <div class="rig-check-row">
+          <span class="rig-check-num">03</span>
+          <div>
+            <strong>Custom 90-Day Scaling Plan</strong>
+            <span>Leave with exact numbers and next steps, whether you plug into TRIG or run it in-house.</span>
+          </div>
+        </div>
+      </div>
+
       <div class="rig-rail-takeaways rig-stagger-3">
         <div class="rig-takeaway">
-          <strong>Live System Audit</strong>
-          <span>We inspect your current lead flow, follow-up speed, and conversion bottlenecks together.</span>
+          <strong>Direct Partner Review</strong>
+          <span>Both Johnny &amp; Javier review your model live, not an outsourced setter.</span>
         </div>
         <div class="rig-takeaway">
-          <strong>Concrete 90-Day Plan</strong>
-          <span>You leave with exact numbers and next steps, whether we partner together or not.</span>
+          <strong>Zero Fluff Deck</strong>
+          <span>Real ad accounts, live GHL pipelines, and carrier-direct economics.</span>
         </div>
       </div>
     </aside>
@@ -844,16 +937,23 @@
           <iframe
             src="https://link.brockequities.com/widget/booking/m6f8GDD9TTsnJgnI4mP6"
             allow="payment"
-            style="width: 100%; min-height: 750px; border: none; overflow: hidden;"
+            style="width: 100%; min-height: 770px; border: none; overflow: hidden;"
             scrolling="no"
             id="m6f8GDD9TTsnJgnI4mP6_booking"
             title="Choose a time for your call with Johnny Brock and Javier Martinez"
           ></iframe>
         </div>
 
-        <p class="rig-cal-foot-note">
-          Once you confirm your time, you will be taken straight to our 7-minute pre-call briefing page.
-        </p>
+        <div class="rig-cal-subbar">
+          <div class="rig-cal-subitem">
+            <strong>1-on-1 Screen-Share Session</strong>
+            <span>Come ready to talk through your current monthly volume and carrier setup.</span>
+          </div>
+          <div class="rig-cal-subitem">
+            <strong>Instant 7-Min Briefing Next</strong>
+            <span>Confirming your time routes you straight to our pre-call walkthrough video.</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
