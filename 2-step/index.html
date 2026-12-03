@@ -150,7 +150,7 @@
     }
 
     @keyframes rigEnterUp {
-      from { opacity: 0; transform: translate3d(0, 14px, 0); }
+      from { opacity: 0; transform: translate3d(0, 22px, 0); }
       to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
 
@@ -159,20 +159,25 @@
       to { transform: scaleX(1); }
     }
 
-    .rig-stagger-1 { animation: rigEnterUp 0.5s var(--ease) both; }
-    .rig-stagger-2 { animation: rigEnterUp 0.5s var(--ease) 0.08s both; }
-    .rig-stagger-3 { animation: rigEnterUp 0.5s var(--ease) 0.16s both; }
+    .rig-stagger-1 { animation: rigEnterUp 0.6s var(--ease) both; }
+    .rig-stagger-2 { animation: rigEnterUp 0.6s var(--ease) 0.1s both; }
+    .rig-stagger-3 { animation: rigEnterUp 0.6s var(--ease) 0.2s both; }
 
     .rig-reveal {
       opacity: 0;
-      transform: translate3d(0, 14px, 0);
-      transition: opacity 0.42s var(--ease), transform 0.42s var(--ease);
+      transform: translate3d(0, 24px, 0);
+      transition: opacity 0.62s var(--ease), transform 0.62s var(--ease);
+      will-change: opacity, transform;
     }
 
     .rig-reveal.is-visible {
       opacity: 1;
       transform: translate3d(0, 0, 0);
     }
+
+    .rig-reveal-d1 { transition-delay: 0.08s; }
+    .rig-reveal-d2 { transition-delay: 0.16s; }
+    .rig-reveal-d3 { transition-delay: 0.24s; }
 
     /* Signature TRIG Button-in-Button CTA */
     .rig-btn {

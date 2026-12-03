@@ -150,7 +150,7 @@
     }
 
     @keyframes rigEnterUp {
-      from { opacity: 0; transform: translate3d(0, 14px, 0); }
+      from { opacity: 0; transform: translate3d(0, 22px, 0); }
       to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
 
@@ -159,20 +159,25 @@
       to { transform: scaleX(1); }
     }
 
-    .rig-stagger-1 { animation: rigEnterUp 0.5s var(--ease) both; }
-    .rig-stagger-2 { animation: rigEnterUp 0.5s var(--ease) 0.08s both; }
-    .rig-stagger-3 { animation: rigEnterUp 0.5s var(--ease) 0.16s both; }
+    .rig-stagger-1 { animation: rigEnterUp 0.6s var(--ease) both; }
+    .rig-stagger-2 { animation: rigEnterUp 0.6s var(--ease) 0.1s both; }
+    .rig-stagger-3 { animation: rigEnterUp 0.6s var(--ease) 0.2s both; }
 
     .rig-reveal {
       opacity: 0;
-      transform: translate3d(0, 14px, 0);
-      transition: opacity 0.42s var(--ease), transform 0.42s var(--ease);
+      transform: translate3d(0, 24px, 0);
+      transition: opacity 0.62s var(--ease), transform 0.62s var(--ease);
+      will-change: opacity, transform;
     }
 
     .rig-reveal.is-visible {
       opacity: 1;
       transform: translate3d(0, 0, 0);
     }
+
+    .rig-reveal-d1 { transition-delay: 0.08s; }
+    .rig-reveal-d2 { transition-delay: 0.16s; }
+    .rig-reveal-d3 { transition-delay: 0.24s; }
 
     /* Signature TRIG Button-in-Button CTA */
     .rig-btn {
@@ -329,7 +334,10 @@
     .ty-hero {
       background: var(--paper);
       color: var(--ink);
-      padding: clamp(44px, 6vw, 76px) 0;
+      min-height: calc(100svh - 72px);
+      display: flex;
+      align-items: center;
+      padding: clamp(40px, 5vh, 68px) 0;
       border-bottom: 1px solid var(--line);
     }
 
@@ -487,7 +495,10 @@
     .ty-theater {
       background: var(--black);
       color: var(--white);
-      padding: clamp(56px, 6.5vw, 88px) 0;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: clamp(48px, 6vh, 72px) 0;
       border-bottom: 1px solid var(--line-d);
     }
 
@@ -657,7 +668,10 @@
     .ty-track-band {
       background: var(--white);
       color: var(--ink);
-      padding: clamp(56px, 6.5vw, 88px) 0;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: clamp(56px, 6.5vh, 88px) 0;
       border-bottom: 1px solid var(--line);
     }
 
@@ -730,7 +744,10 @@
     .ty-snap-band {
       background: var(--paper);
       color: var(--ink);
-      padding: clamp(52px, 6vw, 80px) 0;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: clamp(56px, 6.5vh, 88px) 0;
     }
 
     .ty-snap-grid {
@@ -811,6 +828,13 @@
     }
 
     @media (max-width: 960px) {
+      .ty-hero,
+      .ty-theater,
+      .ty-track-band,
+      .ty-snap-band {
+        min-height: auto;
+        padding: 52px 0;
+      }
       .ty-hero-grid,
       .ty-chapter-matrix,
       .ty-track-grid,
@@ -897,7 +921,7 @@
 
   <section class="ty-theater" id="briefing" aria-labelledby="briefingHeading">
     <div class="rig-wrap">
-      <div class="ty-theater-head">
+      <div class="ty-theater-head rig-reveal">
         <h2 id="briefingHeading" class="rig-h">
           Watch This Before We Meet
           <span class="rig-e">(Saves 20 Minutes On The Call).</span>
@@ -908,7 +932,7 @@
         </div>
       </div>
 
-      <div class="ty-cinema-box" id="bookedVslBox">
+      <div class="ty-cinema-box rig-reveal rig-reveal-d1" id="bookedVslBox">
         <video id="bookedVslVideo" playsinline preload="metadata" poster="https://javmartz04-ship-it.github.io/rig-playbook-optin/assets/booked-poster.webp" src="https://therealinsurancegroup.com/assets/video/booked-vsl.mp4"></video>
         <div class="ty-cinema-overlay" id="bookedVslOverlay">
           <button type="button" class="ty-play-gold" id="bookedPlayBtn" aria-label="Play pre-call briefing video">
@@ -922,7 +946,7 @@
         <div class="ty-progress-fill" id="videoProgressFill"></div>
       </div>
 
-      <div class="ty-chapter-matrix" aria-label="Jump to a question">
+      <div class="ty-chapter-matrix rig-reveal rig-reveal-d2" aria-label="Jump to a question">
         <button type="button" class="ty-ch-cell" data-seek="38" data-note="How Johnny & Javier audit your territory, ad spend, and follow-up pipeline live."><span class="ty-ch-cell-top"><span>01</span><span>0:38</span></span><span class="ty-ch-cell-title">What We'll Look At On The Call</span></button>
         <button type="button" class="ty-ch-cell" data-seek="80" data-note="Daily training calls, scripts, and objection handling for solo agents and downlines."><span class="ty-ch-cell-top"><span>02</span><span>1:20</span></span><span class="ty-ch-cell-title">How Would You Train My Agents?</span></button>
         <button type="button" class="ty-ch-cell" data-seek="147" data-note="How carrier contracting and hierarchy alignment work cleanly without disrupting your book."><span class="ty-ch-cell-top"><span>03</span><span>2:27</span></span><span class="ty-ch-cell-title">How Does The Contract Move Work?</span></button>
@@ -946,20 +970,20 @@
         <p>No spreadsheets or formal decks needed. Rough numbers let us model your real territory math in minutes.</p>
       </div>
 
-      <div class="ty-track-grid rig-reveal">
-        <div class="ty-track-step">
+      <div class="ty-track-grid">
+        <div class="ty-track-step rig-reveal">
           <span class="ty-track-ghost" aria-hidden="true">01</span>
           <h3>Last 90-Day Policy Volume</h3>
           <p>Roughly how many Medicare Advantage, Supplement, or ancillary policies you or your team wrote recently.</p>
         </div>
 
-        <div class="ty-track-step">
+        <div class="ty-track-step rig-reveal rig-reveal-d1">
           <span class="ty-track-ghost" aria-hidden="true">02</span>
           <h3>Target Counties &amp; Ad Spend</h3>
           <p>Which states you are licensed in and what you currently spend each month on leads, mailers, or Meta ads.</p>
         </div>
 
-        <div class="ty-track-step">
+        <div class="ty-track-step rig-reveal rig-reveal-d2">
           <span class="ty-track-ghost" aria-hidden="true">03</span>
           <h3>Join From A Laptop</h3>
           <p>We share live ad accounts, funnel flows, and Real CRM automations on screen so a desktop view works best.</p>
@@ -969,8 +993,8 @@
   </section>
 
   <section class="ty-snap-band" aria-labelledby="snapHeading">
-    <div class="rig-wrap ty-snap-grid rig-reveal">
-      <div class="ty-snap-controls">
+    <div class="rig-wrap ty-snap-grid">
+      <div class="ty-snap-controls rig-reveal">
         <div class="ty-snap-field">
           <label for="snapVolume">Current Monthly Medicare Apps</label>
           <select id="snapVolume">
@@ -1000,7 +1024,7 @@
         </div>
       </div>
 
-      <div class="ty-snap-card">
+      <div class="ty-snap-card rig-reveal rig-reveal-d1">
         <h2 id="snapHeading" class="rig-h">60-Second <span class="rig-e">Session Brief</span></h2>
         <p id="snapSummaryText"></p>
         <button type="button" class="ty-copy-btn" id="copySnapBtn">Copy My Prep Notes</button>
