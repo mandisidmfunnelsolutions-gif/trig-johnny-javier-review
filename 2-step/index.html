@@ -559,7 +559,60 @@
     }
 
     /* ==========================================================================
-       SECTION 2: PURE WHITE EDITORIAL LEDGER & .ROWS (ZERO CARDS)
+       SECTION 1B: ARCHITECTURAL EDITORIAL TICKER STRIP (1px HAIRLINES)
+       ========================================================================== */
+    .rig-ticker {
+      background: var(--soft);
+      color: var(--on-d);
+      border-bottom: 1px solid var(--line-d);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 13px 0;
+    }
+
+    .rig-ticker-track {
+      display: inline-flex;
+      align-items: center;
+      gap: 36px;
+      animation: rigTicker 38s linear infinite;
+      will-change: transform;
+    }
+
+    .rig-ticker:hover .rig-ticker-track {
+      animation-play-state: paused;
+    }
+
+    .rig-ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 36px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--on-d-m);
+    }
+
+    .rig-ticker-item strong {
+      color: var(--gold);
+      font-weight: 800;
+    }
+
+    .rig-ticker-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+      opacity: 0.7;
+    }
+
+    @keyframes rigTicker {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    /* ==========================================================================
+       SECTION 2: TYPELAB / MNTN EDITORIAL LEDGER & GHOSTED NUMERALS
        ========================================================================== */
     .rig-ledger-band {
       background: var(--white);
@@ -575,6 +628,10 @@
       align-items: start;
     }
 
+    .rig-ledger-left {
+      padding-right: clamp(0px, 2vw, 24px);
+    }
+
     .rig-ledger-left h2 {
       font-size: clamp(1.85rem, 2.9vw, 2.5rem);
       color: var(--ink);
@@ -588,6 +645,16 @@
     .rig-ledger-left p {
       font-size: 16.5px;
       color: var(--body);
+      margin: 0 0 24px;
+    }
+
+    .rig-margin-note {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 16px;
+      color: var(--gold-ink);
+      padding: 12px 0 12px 16px;
+      border-left: 1px solid var(--gold-ink);
       margin: 0 0 28px;
     }
 
@@ -625,8 +692,22 @@
     }
 
     .rig-row {
-      padding: 22px 0;
+      position: relative;
+      padding: 26px 0 26px 56px;
       border-bottom: 1px solid var(--line);
+    }
+
+    .rig-row-ghost {
+      position: absolute;
+      left: 0;
+      top: 18px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 38px;
+      line-height: 1;
+      color: rgba(10, 10, 10, 0.14);
+      font-variant-numeric: tabular-nums;
+      pointer-events: none;
     }
 
     .rig-row h3 {
@@ -772,6 +853,19 @@
     </div>
   </section>
 
+  <div class="rig-ticker" aria-hidden="true">
+    <div class="rig-ticker-track">
+      <span class="rig-ticker-item"><strong>$5.92 CPL</strong> Internal Meta Benchmark <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>2,558 Leads</strong> On $15,136 Ad Spend <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>4,000+</strong> Medicare Policies Submitted <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>1-on-1</strong> With Johnny Brock &amp; Javier Martinez <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>$5.92 CPL</strong> Internal Meta Benchmark <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>2,558 Leads</strong> On $15,136 Ad Spend <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>4,000+</strong> Medicare Policies Submitted <span class="rig-ticker-dot"></span></span>
+      <span class="rig-ticker-item"><strong>1-on-1</strong> With Johnny Brock &amp; Javier Martinez <span class="rig-ticker-dot"></span></span>
+    </div>
+  </div>
+
   <section class="rig-ledger-band" aria-labelledby="agendaHeading">
     <div class="rig-wrap rig-ledger-grid">
       <div class="rig-ledger-left rig-reveal">
@@ -781,6 +875,9 @@
         </h2>
         <p>
           Since you have already connected with our team, we skip the introductory pitch and spend our session looking directly at your territory, ad math, and GoHighLevel backend.
+        </p>
+        <p class="rig-margin-note">
+          "No slide decks. Just your numbers, your territory, and a real plan."
         </p>
 
         <div class="rig-stat-ledger" aria-label="The Real Insurance Group verified metrics">
@@ -802,17 +899,20 @@
       <div class="rig-reveal">
         <div class="rig-rows">
           <div class="rig-row">
-            <h3>1. Your Current Pipeline &amp; Lead Economics</h3>
+            <span class="rig-row-ghost" aria-hidden="true">01</span>
+            <h3>Your Current Pipeline &amp; Lead Economics</h3>
             <p>We review what you are writing today, what you are paying per lead or booked appointment, and where good prospects are falling out of your pipeline.</p>
           </div>
 
           <div class="rig-row">
-            <h3>2. Paid Acquisition &amp; Real CRM Automation</h3>
+            <span class="rig-row-ghost" aria-hidden="true">02</span>
+            <h3>Paid Acquisition &amp; Real CRM Automation</h3>
             <p>Javier breaks down how we pair targeted Medicare campaigns (Turning 65, Med Supp, Dental-First, or Dual/SNP) with instant speed-to-lead SMS, calendar routing, and 90-day reactivation inside Real CRM.</p>
           </div>
 
           <div class="rig-row">
-            <h3>3. Your Next 90 Days With Johnny &amp; Javier</h3>
+            <span class="rig-row-ghost" aria-hidden="true">03</span>
+            <h3>Your Next 90 Days With Johnny &amp; Javier</h3>
             <p>Johnny and Javier lay out the cleanest path for your solo book or downline agents, answer every compensation and systems question plainly, and let you decide with zero pressure.</p>
           </div>
         </div>

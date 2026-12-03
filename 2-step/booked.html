@@ -689,8 +689,22 @@
     }
 
     .tk-prep-row {
-      padding: 18px 0;
+      position: relative;
+      padding: 20px 0 20px 52px;
       border-bottom: 1px solid var(--line);
+    }
+
+    .tk-prep-ghost {
+      position: absolute;
+      left: 0;
+      top: 15px;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 32px;
+      line-height: 1;
+      color: rgba(10, 10, 10, 0.14);
+      font-variant-numeric: tabular-nums;
+      pointer-events: none;
     }
 
     .tk-prep-row h3 {
@@ -849,19 +863,23 @@
 
         <div class="tk-prep-list">
           <div class="tk-prep-row">
-            <h3>1. Last 90-Day Policy Volume &amp; Close Rate</h3>
+            <span class="tk-prep-ghost" aria-hidden="true">01</span>
+            <h3>Last 90-Day Policy Volume &amp; Close Rate</h3>
             <p>Roughly how many Medicare Advantage, Supplement, or ancillary applications you or your agents wrote recently.</p>
           </div>
           <div class="tk-prep-row">
-            <h3>2. Primary Target Counties &amp; Licensed States</h3>
+            <span class="tk-prep-ghost" aria-hidden="true">02</span>
+            <h3>Primary Target Counties &amp; Licensed States</h3>
             <p>Where you are licensed and want Javier to model paid Medicare lead flow first.</p>
           </div>
           <div class="tk-prep-row">
-            <h3>3. Current Lead Spend &amp; CRM Setup</h3>
+            <span class="tk-prep-ghost" aria-hidden="true">03</span>
+            <h3>Current Lead Spend &amp; CRM Setup</h3>
             <p>What you spend monthly on vendors, mailers, or Meta ads today, and whether you already run GoHighLevel.</p>
           </div>
           <div class="tk-prep-row">
-            <h3>4. Quiet Environment At A Desk</h3>
+            <span class="tk-prep-ghost" aria-hidden="true">04</span>
+            <h3>Quiet Environment At A Desk</h3>
             <p>We share live ad accounts, funnel numbers, and Real CRM workflows on screen, so joining from a laptop works best.</p>
           </div>
         </div>
